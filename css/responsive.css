@@ -1,0 +1,30 @@
+/* SP Password Studio — responsive rules */
+@media (max-width:900px){
+  .tool-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:1.8rem}
+  .hero{padding:40px 0 34px}
+}
+@media (max-width:600px){
+  body{font-size:15px}
+  .wrap{padding:0 14px}
+  .header-inner{padding:10px 14px}
+  .brand b{font-size:1rem}
+  .main-nav a{padding:7px 9px;font-size:.9rem}
+  h1{font-size:1.55rem}
+  h2{font-size:1.3rem}
+  .hero{padding:32px 0 28px}
+  .card{padding:16px}
+  .check-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .result-box{font-size:1rem}
+  .btn{padding:11px 16px}
+  .steps li{padding-left:46px}
+}
+@media (max-width:360px){
+  .btn-row .btn{flex:1 1 100%;justify-content:center}
+  .result-box{font-size:.92rem}
+}
