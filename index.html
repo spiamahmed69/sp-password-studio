@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Password Generator &amp; Strength Checker | SP Password Studio — SP Siam Ahmed Project</title>
+<meta name="description" content="Generate strong random passwords, check password strength, build memorable passphrases and PINs — all inside your browser, nothing uploaded. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-password-studio/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Password Generator &amp; Strength Checker | SP Password Studio — SP Siam Ahmed Project">
+<meta property="og:description" content="Strong passwords, passphrases and PINs generated locally in your browser. Check strength with honest, explained scoring. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-password-studio/">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-password-studio/favicon.svg">
+<meta property="og:site_name" content="SP Password Studio">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Password Generator &amp; Strength Checker | SP Password Studio">
+<meta name="twitter:description" content="Generate strong passwords, check strength, build passphrases — fully offline, in your browser. Free, no sign-up.">
+<meta name="theme-color" content="#0d1420">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP Password Studio","url":"https://spiamahmed69.github.io/sp-password-studio/","description":"Generate strong random passwords, check password strength, build memorable passphrases and generate PINs — everything runs locally in the browser and nothing is uploaded.","applicationCategory":"SecurityApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-password-studio/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the password tools</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#06202a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5 20 3M15 6l3 3M18 3l2.5 2.5"/></svg></span><span><b>SP Password Studio</b><span>Generate · Check · Remember</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Studio</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Security tools · Free · A Nlith Agency project</p>
+<h1>Strong passwords, made in your browser</h1>
+<p class="lead">Generate a random password, check how strong one really is, or build a passphrase you can actually remember. Everything runs on your own device — no password, passphrase or PIN is ever uploaded, stored or sent anywhere.</p>
+<p><span class="hero-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5.5v5.6c0 5 3.4 9.4 8 10.9 4.6-1.5 8-5.9 8-10.9V5.5L12 2z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg>100% offline — your passwords never leave this device</span></p>
+</div></section>
+
+<section><div class="wrap">
+<div class="tool-grid">
+
+<!-- Password generator -->
+<div class="card full">
+<div class="icon-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5 20 3M15 6l3 3M18 3l2.5 2.5"/></svg><h2>Password generator</h2></div>
+<p class="muted">Random passwords from your device's secure random generator (<span class="mono">crypto.getRandomValues</span>). Change any option and a fresh password is made at once.</p>
+<div class="field">
+<label for="genLength">Length: <output id="genLengthVal" for="genLength">16 characters</output></label>
+<div class="range-row"><input type="range" id="genLength" min="8" max="64" step="1" value="16"></div>
+</div>
+<div class="field"><span class="label">Character types</span>
+<div class="check-grid">
+<label class="check"><input type="checkbox" id="optUpper" checked><span>Uppercase <small>A–Z</small></span></label>
+<label class="check"><input type="checkbox" id="optLower" checked><span>Lowercase <small>a–z</small></span></label>
+<label class="check"><input type="checkbox" id="optDigits" checked><span>Digits <small>0–9</small></span></label>
+<label class="check"><input type="checkbox" id="optSymbols" checked><span>Symbols <small>! @ # $ % &amp; * …</small></span></label>
+</div></div>
+<div class="field"><span class="label">Options</span>
+<div class="check-grid">
+<label class="check"><input type="checkbox" id="optAmbiguous"><span>Exclude ambiguous characters <small>0, O, 1, l, I — easier to read aloud</small></span></label>
+<label class="check"><input type="checkbox" id="optNoRepeat"><span>No repeated characters <small>each character used at most once</small></span></label>
+</div></div>
+<div class="result-box placeholder" id="genOutput" aria-live="polite">Your password will appear here</div>
+<div class="stats">
+<div class="stat"><span>Character set</span><b id="genCharset">—</b></div>
+<div class="stat"><span>Entropy</span><b id="genEntropy">—</b></div>
+<div class="stat"><span>Estimated crack time</span><b id="genCrack">—</b></div>
+</div>
+<p class="notice info">Crack time is an <strong>estimate</strong>: it assumes an offline attacker trying 10 billion guesses per second, and shows the average time (half the total possibilities). A real attack can be faster or slower — use it to compare passwords, not as a guarantee.</p>
+<p class="notice warn hidden" id="genError" role="alert"></p>
+<div class="btn-row" style="margin-top:14px">
+<button type="button" class="btn" id="generateBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>Generate again</button>
+<button type="button" class="btn btn-ghost" id="genCopyBtn">Copy password</button>
+<button type="button" class="btn btn-ghost" id="genToggleBtn">Hide</button>
+</div>
+</div>
+
+<!-- Strength checker -->
+<div class="card">
+<div class="icon-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5.5v5.6c0 5 3.4 9.4 8 10.9 4.6-1.5 8-5.9 8-10.9V5.5L12 2z"/><path d="M12 8v5M12 16.5v.01"/></svg><h2>Strength checker</h2></div>
+<p class="muted">Type a password to see its score. Every point is explained below — no password is ever called "unhackable".</p>
+<div class="field">
+<label for="strengthInput">Your password</label>
+<input type="password" id="strengthInput" autocomplete="off" placeholder="Type a password to check it">
+</div>
+<div class="btn-row"><button type="button" class="btn btn-ghost btn-sm" id="strengthToggle">Show</button></div>
+<div id="strengthResult" class="hidden">
+<div class="meter" role="img" aria-label="Password strength meter"><div class="meter-fill" id="strengthFill"></div></div>
+<div class="meter-row"><span class="meter-label" id="strengthLabel">—</span><span class="meter-score" id="strengthScore">—</span></div>
+<ul class="check-list" id="strengthChecks"></ul>
+<p class="notice bad hidden" id="strengthWarn" role="alert"></p>
+</div>
+</div>
+
+<!-- Passphrase generator -->
+<div class="card">
+<div class="icon-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><h2>Passphrase generator</h2></div>
+<p class="muted">Four random words are easier to remember than a jumble of symbols — and with 272 words to pick from, a 4-word passphrase still has about 32 bits of entropy.</p>
+<div class="field">
+<label for="ppWords">Words: <output id="ppWordsVal" for="ppWords">4 words</output></label>
+<div class="range-row"><input type="range" id="ppWords" min="3" max="8" step="1" value="4"></div>
+</div>
+<div class="field">
+<label for="ppSep">Separator</label>
+<select id="ppSep">
+<option value="-" selected>Hyphen ( - )</option>
+<option value=" ">Space</option>
+<option value=".">Dot ( . )</option>
+<option value="_">Underscore ( _ )</option>
+<option value="">No separator</option>
+</select>
+</div>
+<div class="field"><span class="label">Options</span>
+<div class="check-grid">
+<label class="check"><input type="checkbox" id="ppCapitalize"><span>Capitalise each word</span></label>
+<label class="check"><input type="checkbox" id="ppNumber"><span>Add a random number</span></label>
+</div></div>
+<div class="result-box placeholder" id="ppOutput" aria-live="polite">Your passphrase will appear here</div>
+<div class="stats">
+<div class="stat"><span>Entropy</span><b id="ppEntropy">—</b></div>
+<div class="stat"><span>Estimated crack time</span><b id="ppCrack">—</b></div>
+</div>
+<div class="btn-row" style="margin-top:14px">
+<button type="button" class="btn" id="ppGenerateBtn">Generate passphrase</button>
+<button type="button" class="btn btn-ghost" id="ppCopyBtn">Copy</button>
+<button type="button" class="btn btn-ghost" id="ppToggleBtn">Hide</button>
+</div>
+</div>
+
+<!-- Common-password check -->
+<div class="card">
+<div class="icon-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6M11 8v6"/></svg><h2>Is it a common password?</h2></div>
+<p class="muted">Checks your password against a small built-in list of the most commonly used passwords. This is <strong>not</strong> a full breach-database lookup — this tool is fully offline, so it cannot check real breach data. A "not found" result does not mean the password is safe.</p>
+<div class="field">
+<label for="breachInput">Password to check</label>
+<input type="password" id="breachInput" autocomplete="off" placeholder="Type a password">
+</div>
+<div class="btn-row"><button type="button" class="btn" id="breachCheckBtn">Check against the local list</button></div>
+<p class="notice hidden" id="breachResult" role="status"></p>
+<p class="small muted" style="margin-top:12px">For a full check against real breach data, use an external service such as Have I Been Pwned — that check happens on their site, not here.</p>
+</div>
+
+<!-- PIN generator -->
+<div class="card">
+<div class="icon-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h2>PIN generator</h2></div>
+<p class="muted">Random numeric PINs for phone locks and keypads. A 4-digit PIN has only 10,000 combinations — use 6 or 8 digits where you can, and never reuse a PIN from another device.</p>
+<div class="btn-row">
+<button type="button" class="btn btn-ghost" data-pin="4">4-digit PIN</button>
+<button type="button" class="btn btn-ghost" data-pin="6">6-digit PIN</button>
+<button type="button" class="btn btn-ghost" data-pin="8">8-digit PIN</button>
+</div>
+<div class="result-box placeholder" id="pinOutput" style="margin-top:14px" aria-live="polite">Your PIN will appear here</div>
+<div class="btn-row" style="margin-top:14px"><button type="button" class="btn btn-ghost" id="pinCopyBtn">Copy PIN</button></div>
+</div>
+
+</div><!-- /tool-grid -->
+
+<!-- History -->
+<div class="card" style="margin-top:22px">
+<div class="icon-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><h2>Session history</h2></div>
+<p class="muted">Passwords you generate in this tab are listed here so you can copy one again. <strong>History is kept only in this browser tab's memory.</strong> It is never saved to localStorage, never stored on disk by this site, and disappears when you close or refresh the page. That is a deliberate security choice.</p>
+<p class="empty-note hidden" id="historyEmpty">Nothing generated yet in this session.</p>
+<ul class="history-list" id="historyList"></ul>
+<div class="btn-row" style="margin-top:14px"><button type="button" class="btn btn-danger" id="clearHistoryBtn">Clear history</button></div>
+</div>
+
+<div class="card">
+<h2>How to use these tools safely</h2>
+<p>Use a different password for every account — if one site leaks, the others stay safe. Store the passwords in a password manager instead of reusing one you can remember. Turn on two-factor authentication wherever it is offered. And remember: this page never sees your accounts, never asks for your email, and never uploads anything — if any site claiming to be a password tool asks you to paste a password into a form that sends it somewhere, close it.</p>
+<p><a href="how-to.html">Read the step-by-step guide</a> · <a href="faq.html">Common questions</a></p>
+</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP Password Studio</h3><p>Generate strong random passwords, check password strength, build memorable passphrases and PINs — all inside your browser. Nothing is uploaded or stored.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Password studio</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-password-studio">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-password-studio/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-password-studio">github.com/spiamahmed69/sp-password-studio</a>.</p>
+</div></footer>
+<script src="js/modules/words.js"></script>
+<script src="js/modules/passwords.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

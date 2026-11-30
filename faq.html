@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — Password Safety Questions | SP Password Studio — SP Siam Ahmed Project</title>
+<meta name="description" content="Answers about SP Password Studio: are passwords uploaded, what entropy means, what crack-time estimates assume, and whether this checks real breach data. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-password-studio/faq.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FAQ — Password Safety Questions | SP Password Studio — SP Siam Ahmed Project">
+<meta property="og:description" content="Are my passwords uploaded? What does entropy mean? Does this check real breach data? Honest answers. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-password-studio/faq.html">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-password-studio/favicon.svg">
+<meta property="og:site_name" content="SP Password Studio">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FAQ | SP Password Studio">
+<meta name="twitter:description" content="Honest answers about password safety, entropy, crack-time estimates and breach checks.">
+<meta name="theme-color" content="#0d1420">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP Password Studio","url":"https://spiamahmed69.github.io/sp-password-studio/faq.html","description":"Frequently asked questions about SP Password Studio and password safety.","applicationCategory":"SecurityApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-password-studio/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://spiamahmed69.github.io/sp-password-studio/faq.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are my passwords sent anywhere when I use SP Password Studio?","acceptedAnswer":{"@type":"Answer","text":"No. Every tool runs in your browser with JavaScript. No password, passphrase or PIN is uploaded, stored on a server, or sent anywhere. You can disconnect from the internet after the page loads and everything still works."}},{"@type":"Question","name":"What does the entropy number mean?","acceptedAnswer":{"@type":"Answer","text":"Entropy in bits measures how many possibilities an attacker must try. It is calculated from the password length and the size of the character set: bits = length × log2(charset size). A 16-character password from 94 characters has about 105 bits — roughly 2^105 possibilities."}},{"@type":"Question","name":"What does the crack-time estimate assume?","acceptedAnswer":{"@type":"Answer","text":"It assumes an offline attacker trying 10 billion guesses per second, and shows the average time (half of all possibilities). It is an estimate for comparing passwords, not a guarantee — a real attack can be faster or slower."}},{"@type":"Question","name":"Can this tool tell me if my password was in a data breach?","acceptedAnswer":{"@type":"Answer","text":"Not fully. The common-password check only looks in a small built-in list of the most commonly used passwords. A full breach check needs an external service such as Have I Been Pwned, which this fully offline tool does not do."}},{"@type":"Question","name":"Why is my long password rated weak?","acceptedAnswer":{"@type":"Answer","text":"Usually because it is a commonly used password, or it contains a keyboard sequence (like qwerty or 123), repeated characters, or a common dictionary word. Read the checklist under the score — each line explains what hurt it."}},{"@type":"Question","name":"Are passphrases better than random passwords?","acceptedAnswer":{"@type":"Answer","text":"A passphrase of 4 random words is easier to remember and still strong, but a 16-character random password has more entropy (about 105 bits versus about 32 bits for 4 words). Use passphrases where you must type or remember the password, and random passwords — stored in a password manager — everywhere else."}},{"@type":"Question","name":"Do you store the passwords I generate?","acceptedAnswer":{"@type":"Answer","text":"No. History is kept only in the current browser tab's memory, never in localStorage, and it disappears when you close or refresh the page. That is a deliberate security choice."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to questions</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#06202a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5 20 3M15 6l3 3M18 3l2.5 2.5"/></svg></span><span><b>SP Password Studio</b><span>Generate · Check · Remember</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Studio</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html" aria-current="page">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FAQ · SP Password Studio</p>
+<h1>Password questions, answered honestly</h1>
+<p class="lead">No marketing promises here — what the tool can and cannot do, in plain words.</p>
+</div></section>
+<section><div class="wrap">
+<div class="faq-item"><h2>Are my passwords sent anywhere when I use SP Password Studio?</h2><p>No. Every tool runs in your browser with JavaScript. No password, passphrase or PIN is uploaded, stored on a server, or sent anywhere. You can disconnect from the internet after the page loads and everything still works.</p></div>
+<div class="faq-item"><h2>What does the entropy number mean?</h2><p>Entropy in bits measures how many possibilities an attacker must try. It is calculated from the password length and the size of the character set: bits = length × log<sub>2</sub>(character set size). A 16-character password drawn from 94 characters has about 105 bits — roughly 2<sup>105</sup> possibilities.</p></div>
+<div class="faq-item"><h2>What does the crack-time estimate assume?</h2><p>It assumes an offline attacker trying 10 billion guesses per second, and shows the average time (half of all possibilities). It is an estimate for comparing passwords, not a guarantee — a real attack can be faster or slower.</p></div>
+<div class="faq-item"><h2>Can this tool tell me if my password was in a data breach?</h2><p>Not fully. The common-password check only looks in a small built-in list of the most commonly used passwords. A full breach check needs an external service such as Have I Been Pwned, which this fully offline tool does not do.</p></div>
+<div class="faq-item"><h2>Why is my long password rated weak?</h2><p>Usually because it is a commonly used password, or it contains a keyboard sequence (like "qwerty" or "123"), repeated characters, or a common dictionary word. Read the checklist under the score — each line explains what hurt it.</p></div>
+<div class="faq-item"><h2>Are passphrases better than random passwords?</h2><p>A passphrase of 4 random words is easier to remember and still strong, but a 16-character random password has more entropy (about 105 bits versus about 32 bits for 4 words). Use passphrases where you must type or remember the password, and random passwords — stored in a password manager — everywhere else.</p></div>
+<div class="faq-item"><h2>Do you store the passwords I generate?</h2><p>No. History is kept only in the current browser tab's memory, never in localStorage, and it disappears when you close or refresh the page. That is a deliberate security choice.</p></div>
+<p><a href="index.html">Back to the studio</a> · <a href="how-to.html">How to use it</a></p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP Password Studio</h3><p>Generate strong random passwords, check password strength, build memorable passphrases and PINs — all inside your browser. Nothing is uploaded or stored.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Password studio</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-password-studio">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-password-studio/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-password-studio">github.com/spiamahmed69/sp-password-studio</a>.</p>
+</div></footer>
+</body>
+</html>
